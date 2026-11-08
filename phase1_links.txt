@@ -1,0 +1,7 @@
+Student: Hasan Aloreidi
+Student ID: 2220016
+
+Google Colab:
+https://colab.research.google.com/drive/1sa0gCZh9wTPrFtYriLqGf0bqHUP8chp0
+GitHub:
+https://github.com/hasanaloreidi04-ux/iot-network-anomaly-detection
