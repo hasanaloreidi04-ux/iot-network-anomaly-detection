@@ -5,3 +5,15 @@ __pycache__/
 .env
 .env.*
 !.env.example
+
+# Raw network datasets
+*.pcap
+*.pcapng
+/data/public/ciciot2023/raw/
+.gitignore.backup-*
+
+# Raw network datasets
+*.pcap
+*.pcapng
+/data/public/ciciot2023/raw/
+.gitignore.backup-*
