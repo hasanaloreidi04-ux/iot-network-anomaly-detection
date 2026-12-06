@@ -1,3 +1,4 @@
 ﻿"dataset","filename","size_bytes","label","sha256","source_url"
 "CICIoT2023","BenignTraffic.pcap","2048000100","Benign","549A89337F529412F2507F862D06394C95E5966B9C01AAA980511590657D1DC8","https://www.unb.ca/cic/datasets/iotdataset-2023.html"
 "CICIoT2023","Recon-PortScan.pcap","200950957","Attack","E13368BDC571A6EC53F8DD9E5491137DD0656C9D997BD62B323E957722BD4FC1","https://www.unb.ca/cic/datasets/iotdataset-2023.html"
+CICIoT2023,Recon-OSScan.pcap,323891580,Attack,8E99115CA67EA6C34FD68BD713C5BA5AE671A0A90A327568F732279494F804F0,https://www.unb.ca/cic/datasets/iotdataset-2023.html
