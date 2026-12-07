@@ -1,0 +1,108 @@
+{
+    "project": "AI-Powered IoT Network Anomaly Detection",
+    "phase": 2,
+    "dataset": "CICIoT2023",
+    "training_rows": 1269242,
+    "feature_count": 31,
+    "features": [
+        "Header_Length",
+        "Protocol Type",
+        "Time_To_Live",
+        "Rate",
+        "fin_flag_number",
+        "syn_flag_number",
+        "rst_flag_number",
+        "psh_flag_number",
+        "ack_flag_number",
+        "ece_flag_number",
+        "cwr_flag_number",
+        "HTTP",
+        "HTTPS",
+        "DNS",
+        "Telnet",
+        "SMTP",
+        "SSH",
+        "IRC",
+        "TCP",
+        "UDP",
+        "DHCP",
+        "ICMP",
+        "IGMP",
+        "IPv",
+        "Min",
+        "Max",
+        "AVG",
+        "Std",
+        "IAT",
+        "Number",
+        "Variance"
+    ],
+    "excluded_columns": [
+        "label",
+        "scenario",
+        "source_file",
+        "fin_count",
+        "syn_count",
+        "rst_count",
+        "ack_count",
+        "LLC",
+        "ARP",
+        "Tot size",
+        "Tot sum"
+    ],
+    "labels": {
+        "0": "Normal",
+        "1": "Attack"
+    },
+    "sklearn_version": "1.9.1",
+    "created_utc": "2026-12-07T16:55:25.206242+00:00",
+    "purpose": "Phase 2 experimental models",
+    "deployment_ready": false,
+    "models": {
+        "baseline": {
+            "file": "baseline.joblib",
+            "training_seconds": 3.11,
+            "converged": true,
+            "selected_features": 31,
+            "iterations": [
+                34
+            ],
+            "parameters": {
+                "C": "infinity",
+                "solver": "lbfgs",
+                "max_iter": 1000
+            }
+        },
+        "logistic_l1": {
+            "file": "logistic_l1.joblib",
+            "training_seconds": 10.23,
+            "converged": true,
+            "selected_features": 20,
+            "iterations": [
+                11
+            ],
+            "parameters": {
+                "C": 0.001,
+                "l1_ratio": 1.0,
+                "solver": "liblinear",
+                "max_iter": 200,
+                "tol": 0.001
+            }
+        },
+        "logistic_l2": {
+            "file": "logistic_l2.joblib",
+            "training_seconds": 2.57,
+            "converged": true,
+            "selected_features": 31,
+            "iterations": [
+                27
+            ],
+            "parameters": {
+                "C": 0.001,
+                "l1_ratio": 0.0,
+                "solver": "lbfgs",
+                "max_iter": 1000
+            }
+        }
+    }
+}

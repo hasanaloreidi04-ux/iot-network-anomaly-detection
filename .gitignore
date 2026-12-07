@@ -17,3 +17,10 @@ __pycache__/
 *.pcapng
 /data/public/ciciot2023/raw/
 .gitignore.backup-*
+
+# Phase 2 datasets and backups
+/data/public/ciciot2023/official_csv/
+/data/public/ciciot2023/processed/official_features_clean.csv
+/data/local/
+*.bak
+*.bak_*
